@@ -12,5 +12,6 @@ public class ConditonalMethods {
         //find the locator and save the element
         // WebElement fname = driver.findElement(By.name("fname"));
         //   boolean status = fname.isEnabled();
+        // demo
     }
 }
